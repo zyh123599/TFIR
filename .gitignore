@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+*.jsonl
+*.tar
+*.pt
+*.bin
+experiments/checkpoints/
+experiments/results/
+.cache/
+*.egg-info/
